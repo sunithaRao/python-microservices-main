@@ -1,0 +1,12 @@
+
+
+ \ScaleGrad\Hacathon\python-microservices-main> python .\app\service.py
+
+
+Post Man:
+
+http://localhost:5000/start
+
+command:
+
+curl.exe -X POST http://localhost:5000/start
